@@ -1,0 +1,56 @@
+'use strict';
+module.exports = {
+  headline: [
+    { num: '1.2 billion', label: 'people – nearly 1 in 7 – lived with a mental disorder in 2023', src: 'who_md' },
+    { num: '470 million', label: 'people live with an anxiety disorder, the most common group', src: 'who_anx' },
+    { num: '322 million', label: 'people live with depression. Effective treatment exists for all severities', src: 'who_dep' },
+    { num: '1 in 4', label: 'people with an anxiety disorder receive any treatment (27.6%)', src: 'who_anx' },
+    { num: '10%', label: 'of adults in Nepal had a mental disorder in their lifetime (National Mental Health Survey, 2020)', src: null, note: 'Nepal Health Research Council, 2021' },
+  ],
+  pillars: [
+    { icon: '😴', t: 'Sleep', d: 'Keep a consistent schedule and reduce evening screen light.', src: 'nimh_care' },
+    { icon: '🚶', t: 'Movement', d: 'Even short walks add up; build towards 150–300 minutes a week of moderate activity.', src: 'nimh_care' },
+    { icon: '🥗', t: 'Regular meals', d: 'Eat regularly and stay hydrated; cut back caffeine and alcohol if they affect mood.', src: 'nimh_care' },
+    { icon: '🫶', t: 'Connection', d: 'Stay in touch with friends and family for emotional and practical support.', src: 'who_social' },
+    { icon: '🎨', t: 'Enjoyment', d: 'Schedule music, reading, nature or a low-stress hobby – regularly, not only when free.', src: 'nimh_care' },
+    { icon: '🌬️', t: 'Relaxation', d: 'Meditation, muscle relaxation and breathing exercises calm the body\'s stress response.', src: 'nimh_care' },
+  ],
+  therapies: [
+    { name: 'Cognitive behavioural therapy (CBT)', best: 'Depression, anxiety, OCD, PTSD (trauma-focused), insomnia (CBT-I)', what: 'Links thoughts, feelings and behaviours; teaches practical skills you keep using.', src: ['who_dep', 'who_anx', 'nice_dep'] },
+    { name: 'Behavioural activation', best: 'Depression', what: 'Plans small valued activities to rebuild mood. Simple enough to be delivered by trained lay counsellors.', src: ['who_dep', 'hap_trial'] },
+    { name: 'Interpersonal therapy (IPT)', best: 'Depression, bipolar (supportive)', what: 'Focuses on relationships, loss and life transitions.', src: ['who_dep', 'who_bip'] },
+    { name: 'Problem-solving therapy', best: 'Depression, stress', what: 'A step-by-step method to define a problem, brainstorm, choose and test a solution.', src: ['who_dep'] },
+    { name: 'Exposure & response prevention (ERP)', best: 'OCD, phobias, panic', what: 'Gradually facing fears while not performing rituals or avoidance.', src: ['nice_ocd', 'who_anx'] },
+    { name: 'Trauma-focused CBT and EMDR', best: 'PTSD', what: 'Structured therapies to process traumatic memories, named by WHO as best-evidenced.', src: ['who_ptsd', 'nice_ptsd'] },
+    { name: 'Mindfulness-based approaches', best: 'Stress, relapse prevention in recurrent depression', what: 'Paying attention to the present without judgement. NICE recommends mindfulness-based cognitive therapy for people with recurrent depression who are currently well.', src: ['nice_dep', 'nimh_care'] },
+    { name: 'Psychoeducation & family interventions', best: 'Bipolar, psychosis, eating disorders', what: 'Teaches patients and families about the condition, warning signs and how to support recovery.', src: ['who_bip', 'who_schiz', 'nice_eat'] },
+  ],
+  myths: [
+    { m: 'Mental illness is a sign of weakness.', f: 'Mental disorders are health conditions with biological, psychological and social causes. They affect people of every background.', src: 'who_md' },
+    { m: 'People do not recover from mental illness.', f: 'Many people recover fully or learn to manage their condition well – for example, at least 1 in 3 people with schizophrenia can fully recover (WHO).', src: 'who_schiz' },
+    { m: 'Talking about suicide makes it more likely.', f: 'Asking directly and calmly opens the door to help and does not increase risk.', src: 'who_suic' },
+    { m: 'Therapy is only for people in crisis.', f: 'Therapy helps with everyday stress, relationships and prevention as well as with serious conditions.', src: 'nimh_care' },
+    { m: 'You can just snap out of it.', f: 'Depression and anxiety are not choices. Effective treatments exist, and WHO states that depression is treatable at every level of severity.', src: 'who_dep' },
+    { m: 'Children and teenagers do not get depression or anxiety.', f: 'Of the 1.2 billion people with a mental disorder, 146 million children and adolescents have an anxiety disorder and 43 million have depression (WHO, 2023).', src: 'who_md' },
+  ],
+  support: {
+    title: 'How to support someone you are worried about',
+    steps: [
+      { t: 'Start the conversation', d: 'Choose a private, unhurried moment. "I have noticed you seem low lately. How are you really doing?"' },
+      { t: 'Listen without fixing', d: 'Let them talk. Avoid "at least…" or "just cheer up". Reflect back what you hear.' },
+      { t: 'Ask directly about safety', d: 'If you are worried, ask: "Are you having thoughts of suicide?" Asking does not plant the idea.' },
+      { t: 'Encourage professional help', d: 'Offer to help find a doctor or helpline, or to sit with them while they call or book.' },
+      { t: 'Do not leave them alone in a crisis', d: 'If they are in immediate danger, stay with them, remove means of harm if safe, and call emergency services.' },
+      { t: 'Look after yourself too', d: 'Supporting someone is tiring. Share the load and keep your own routines.' },
+    ],
+    src: ['who_suic', 'who_live'],
+  },
+  redflags: [
+    'Low mood, anxiety or loss of interest lasting two weeks or more',
+    'Sleep, appetite or energy changes that persist',
+    'Struggling to work, study or look after yourself',
+    'Panic attacks, intrusive memories or rituals that take over',
+    'Using alcohol or other substances to cope',
+    'Any thoughts of suicide or self-harm – seek help immediately',
+  ],
+};

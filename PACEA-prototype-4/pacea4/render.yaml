@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: pacea
+    runtime: node
+    plan: free
+    buildCommand: echo no build needed
+    startCommand: node server/index.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: PACEA_DEMO
+        value: "1"
+      - key: PACEA_SECURE_COOKIES
+        value: "1"
+      - key: NODE_VERSION
+        value: "22"

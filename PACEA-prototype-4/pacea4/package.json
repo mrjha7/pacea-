@@ -1,0 +1,13 @@
+{
+  "name": "pacea",
+  "version": "4.0.0",
+  "private": true,
+  "description": "PACEA – a calm, evidence-informed mental wellbeing platform (prototype 4)",
+  "type": "commonjs",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node test/smoke.js"
+  },
+  "license": "UNLICENSED"
+}
